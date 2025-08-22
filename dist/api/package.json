@@ -1,0 +1,13 @@
+{
+  "name": "gerar-qrcode-api",
+  "version": "1.0.0",
+  "description": "Vercel Serverless Function for PixUp QR Code generation",
+  "main": "gerar-qrcode.js",
+  "scripts": {
+    "start": "node gerar-qrcode.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
